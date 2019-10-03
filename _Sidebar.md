@@ -13,5 +13,5 @@
 3.3.3. [Ispis certifikata](https://github.com/foivz/r190CS/wiki/3.3.3-Ispis-certifikata)  
 
 
-4. [Podatkovni zahtjevi](https://github.com/foivz/r190CS/wiki/Dokumentacija-sustava-eLearning#4-podatkovni-zahtjevi)      
-5. [Dodatci](https://github.com/foivz/r190CS/wiki/Dokumentacija-sustava-eLearning#5-dodatci)    
+4. [Podatkovni zahtjevi](https://github.com/NovakVed/cs-learning/wiki/Dokumentacija-sustava-eLearning#4-podatkovni-zahtjevi)      
+5. [Dodatci](https://github.com/NovakVed/cs-learning/wiki/Dokumentacija-sustava-eLearning#5-dodatci)    
