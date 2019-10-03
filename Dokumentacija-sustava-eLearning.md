@@ -7,6 +7,7 @@ SADRŽAJ
 |  ------------- | ------------- | ------------- | ------------- |
 | Marko | Črepinko | Inicijalna izrada | 1.0 |
 | Luka | Padežanin | Dodvanje sadržaja nakon sastanka | 1.1 |
+| Vedran | Novak | Dodvanje sadržaja nakon sastanka | 1.2 |
 
 # Sadržaj
 1. [Uvod](#1-uvod)  
