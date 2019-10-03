@@ -1,6 +1,6 @@
 [Početna stranica](https://github.com/foivz/r190CS/wiki)    
     
-1. [Uvod](https://github.com/foivz/r190CS/wiki/Dokumentacija-sustava-eLearning#1-uvod)    
+1. [Uvod](https://github.com/NovakVed/cs-learning/wiki/Dokumentacija-sustava-eLearning)    
 2. [Opis sustava E-learning](https://github.com/foivz/r190CS/wiki/Dokumentacija-sustava-eLearning#2-opis-sustava-e-learning)      
 3. [Funkcionalni i nefunkcionalnih zahtjevi](https://github.com/foivz/r190CS/wiki/Dokumentacija-sustava-eLearning#3-funkcionalni-i-nefunkcionalnih-zahtjevi)  
 3.1.1. [Prijava u aplikaciju](https://github.com/foivz/r190CS/wiki/3.1.1-Prijava-u-aplikaciju)  
